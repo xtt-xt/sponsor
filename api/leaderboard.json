@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "demo": false,
+  "updatedAt": "2026-12-05T19:17:19Z",
+  "summary": {
+    "currency": "¥",
+    "sponsorCount": 0,
+    "totalTimes": 0,
+    "totalAmount": 0
+  },
+  "tiers": [
+    {
+      "key": "t3",
+      "min": 3,
+      "label": {
+        "zh": "微光",
+        "en": "Spark"
+      },
+      "desc": {
+        "zh": "素雅暗哑边框",
+        "en": "Matte hairline border"
+      }
+    },
+    {
+      "key": "t6",
+      "min": 6,
+      "label": {
+        "zh": "温茶",
+        "en": "Warm Tea"
+      },
+      "desc": {
+        "zh": "暖铜细边与顶角折线",
+        "en": "Warm bronze edge & corner ticks"
+      }
+    },
+    {
+      "key": "t10",
+      "min": 10,
+      "label": {
+        "zh": "拾光",
+        "en": "Gleam"
+      },
+      "desc": {
+        "zh": "香槟金描边与微光纹理",
+        "en": "Champagne gold border & fine grain"
+      }
+    },
+    {
+      "key": "t20",
+      "min": 20,
+      "label": {
+        "zh": "鎏金",
+        "en": "Gilded"
+      },
+      "desc": {
+        "zh": "双线内嵌金框与斜向暗纹",
+        "en": "Double inset frame & diagonal weave"
+      }
+    },
+    {
+      "key": "t66",
+      "min": 66,
+      "label": {
+        "zh": "顺遂",
+        "en": "Auspice"
+      },
+      "desc": {
+        "zh": "雕花内角框与柔金扫光",
+        "en": "Filigree corners & gentle gold sheen"
+      }
+    },
+    {
+      "key": "t100",
+      "min": 100,
+      "label": {
+        "zh": "典藏",
+        "en": "Heirloom"
+      },
+      "desc": {
+        "zh": "双层浮雕金框、暗金星尘与流光",
+        "en": "Embossed dual frame, gold dust & luster"
+      }
+    }
+  ],
+  "items": []
+}

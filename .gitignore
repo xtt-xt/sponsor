@@ -1,0 +1,7 @@
+# Local design draft and build files
+/style-compare.html
+/_site/
+__pycache__/
+*.pyc
+
+/assets/wechat-qr.svg

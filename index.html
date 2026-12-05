@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>赞助 · Support</title>
+  <script>
+    try {
+      const theme = localStorage.getItem('sponsor-color-mode');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    } catch (_) { /* Use the system color scheme if storage is unavailable. */ }
+  </script>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <span id="top-title">赞助</span>
+      <div class="topbar-actions">
+        <button type="button" class="ghost-btn" id="theme-btn">切换深浅色</button>
+        <button type="button" class="ghost-btn" id="lang-btn">EN</button>
+      </div>
+    </header>
+    <div class="layout">
+      <aside class="qr-aside" aria-labelledby="quote-text">
+        <h1 id="quote-text">感谢支持呀</h1>
+        <p class="qr-caption" id="qr-caption">微信赞赏码</p>
+        <p class="qr-placeholder" id="qr-placeholder">赞赏码待添加</p>
+        <button type="button" class="qr-frame" id="qr-trigger" aria-haspopup="dialog" aria-controls="qr-modal" hidden><span class="qr-sheet"><img id="qr-img" alt="" draggable="false"></span></button>
+        <p class="qr-sub" id="qr-sub"></p>
+        <div class="stats"><span id="stat-count"></span><span id="stat-times"></span><span id="stat-total"></span></div>
+      </aside>
+      <section aria-labelledby="board-title">
+        <header class="section-bar">
+          <div><h2 id="board-title">赞助榜</h2><p id="demo-label" hidden>演示数据</p></div>
+          <div class="seg-tabs" role="group" aria-labelledby="board-title">
+            <button type="button" id="tab-rank" data-sort="rank" aria-pressed="true">按累计金额</button>
+            <button type="button" id="tab-recent" data-sort="recent" aria-pressed="false">按最近时间</button>
+          </div>
+        </header>
+        <div class="sponsor-list" id="sponsor-list" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+  <dialog class="qr-modal" id="qr-modal" aria-labelledby="modal-title" aria-describedby="modal-hint">
+    <div class="qr-handle" aria-hidden="true"></div>
+    <header class="qr-modal-header">
+      <h2 id="modal-title">微信赞赏码</h2>
+      <button type="button" class="ghost-btn" id="modal-close" autofocus>关闭</button>
+    </header>
+    <img id="qr-modal-img" alt="">
+    <p id="modal-hint">微信扫一扫</p>
+  </dialog>
+  <noscript>请启用 JavaScript 查看赞赏码及赞助榜。 / Enable JavaScript to view the sponsor page.</noscript>
+  <!-- file:// 直接打开时的离线兜底数据（部署到 GitHub Pages 后优先读取 data/*.json） -->
+  <script>
+    window.__FALLBACK_DATA__ = {
+      config: {
+        demo: false,
+        quote: { zh: "感谢支持呀", en: "Thank you for your kind support" },
+        currency: "¥",
+        defaultLanguage: "zh",
+        qrcodes: [
+          {
+            id: "wechat",
+            name: { zh: "微信赞赏码", en: "WeChat Tip Code" },
+            image: "assets/wechat-qr-light.jpg",
+            imageDark: "assets/wechat-qr-dark.jpg",
+            description: { zh: "打开微信扫一扫 · 支持预设或任意金额", en: "Scan with WeChat · Preset or custom amount" }
+          }
+        ],
+        presets: [3, 6, 10, 20, 66, 100],
+        tiers: [
+          { key: "t3", min: 3, label: { zh: "微光", en: "Spark" }, desc: { zh: "素雅暗哑边框", en: "Matte hairline border" } },
+          { key: "t6", min: 6, label: { zh: "温茶", en: "Warm Tea" }, desc: { zh: "暖铜细边与顶角折线", en: "Warm bronze edge & corner ticks" } },
+          { key: "t10", min: 10, label: { zh: "拾光", en: "Gleam" }, desc: { zh: "香槟金描边与微光纹理", en: "Champagne gold border & fine grain" } },
+          { key: "t20", min: 20, label: { zh: "鎏金", en: "Gilded" }, desc: { zh: "双线内嵌金框与斜向暗纹", en: "Double inset frame & diagonal weave" } },
+          { key: "t66", min: 66, label: { zh: "顺遂", en: "Auspice" }, desc: { zh: "雕花内角框与柔金扫光", en: "Filigree corners & gentle gold sheen" } },
+          { key: "t100", min: 100, label: { zh: "典藏", en: "Heirloom" }, desc: { zh: "双层浮雕金框、暗金星尘与流光", en: "Embossed dual frame, gold dust & luster" } }
+        ]
+      },
+      sponsors: []
+    };
+  </script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

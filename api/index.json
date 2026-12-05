@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "demo": false,
+  "updatedAt": "2026-12-05T19:17:19Z",
+  "endpoints": {
+    "qrcodes": "api/qrcodes.json",
+    "sponsors": "api/sponsors.json",
+    "leaderboard": "api/leaderboard.json"
+  },
+  "summary": {
+    "currency": "¥",
+    "sponsorCount": 0,
+    "totalTimes": 0,
+    "totalAmount": 0
+  },
+  "presets": [
+    3,
+    6,
+    10,
+    20,
+    66,
+    100
+  ],
+  "qrcodes": [
+    {
+      "id": "wechat",
+      "name": {
+        "zh": "微信赞赏码",
+        "en": "WeChat Tip Code"
+      },
+      "path": "assets/wechat-qr-light.jpg",
+      "url": "assets/wechat-qr-light.jpg",
+      "variants": {
+        "light": "assets/wechat-qr-light.jpg",
+        "dark": "assets/wechat-qr-dark.jpg"
+      },
+      "description": {
+        "zh": "打开微信扫一扫 · 支持预设或任意金额",
+        "en": "Scan with WeChat · Preset or custom amount"
+      }
+    }
+  ],
+  "leaderboard": []
+}
