@@ -2,7 +2,7 @@ name: Build API & Deploy GitHub Pages
 
 on:
   push:
-    branches: ["main", "master"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -15,35 +15,49 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+  # 构建与上传产物。上传后立刻在同一作业里部署时，deploy-pages 有时会
+  # 在产物被索引之前查询（"Found 0 artifact(s)"），所以部署拆到独立作业。
+  build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Pages
         id: pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Build static JSON API
         env:
-          BASE_URL: ${{ steps.pages.outputs.base_url }}
-        run: python3 scripts/build_api.py
+          # 正式站点为自定义域名根路径；如需临时改动，可用仓库变量 SITE_BASE_URL 覆盖。
+          BASE_URL: ${{ vars.SITE_BASE_URL || 'https://sponsor.xtt.p8.ink' }}
+        run: |
+          set -euo pipefail
+          python3 scripts/build_api.py
+          for f in api/*.json; do python3 -m json.tool "$f" > /dev/null; done
 
       - name: Collect public site files
         run: |
+          set -euo pipefail
+          rm -rf _site
           mkdir -p _site
           cp index.html _site/
           cp -R assets data api _site/
+          touch _site/.nojekyll
+          find _site -type f | sort
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: "_site"
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5

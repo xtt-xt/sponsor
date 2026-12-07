@@ -11,6 +11,13 @@
 - [维护手册](MAINTENANCE.md)：新增赞助者、上传头像、补录明细、更换赞赏码和预览。
 - [API 接入文档](API.md)：供其他应用读取赞赏码、赞助明细和排行榜。赞助页不展示 API 入口。
 
+## 站点地址
+
+- 正式站点（自定义域名）：<https://sponsor.xtt.p8.ink/>
+- 仓库默认地址：<https://xtt-xt.github.io/sponsor/>（会 301 跳转到上面的自定义域名）
+
+绑定自定义域名后，站点直接发布在域名根路径，接口地址形如 `https://sponsor.xtt.p8.ink/api/index.json`，不再需要 `/sponsor` 前缀。
+
 ## 部署到 GitHub Pages
 1. 在 GitHub 新建名为 `sponsor` 的公开仓库并推送代码。
 2. 进入仓库 **Settings → Pages**，在 **Build and deployment → Source** 选择 **GitHub Actions**。

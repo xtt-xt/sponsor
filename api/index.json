@@ -1,17 +1,17 @@
 {
   "version": 1,
   "demo": false,
-  "updatedAt": "2026-12-05T19:17:19Z",
+  "updatedAt": "2026-12-07T10:53:46Z",
   "endpoints": {
-    "qrcodes": "api/qrcodes.json",
-    "sponsors": "api/sponsors.json",
-    "leaderboard": "api/leaderboard.json"
+    "qrcodes": "https://sponsor.xtt.p8.ink/api/qrcodes.json",
+    "sponsors": "https://sponsor.xtt.p8.ink/api/sponsors.json",
+    "leaderboard": "https://sponsor.xtt.p8.ink/api/leaderboard.json"
   },
   "summary": {
     "currency": "¥",
-    "sponsorCount": 0,
-    "totalTimes": 0,
-    "totalAmount": 0
+    "sponsorCount": 1,
+    "totalTimes": 1,
+    "totalAmount": 9.9
   },
   "presets": [
     3,
@@ -29,10 +29,10 @@
         "en": "WeChat Tip Code"
       },
       "path": "assets/wechat-qr-light.jpg",
-      "url": "assets/wechat-qr-light.jpg",
+      "url": "https://sponsor.xtt.p8.ink/assets/wechat-qr-light.jpg",
       "variants": {
-        "light": "assets/wechat-qr-light.jpg",
-        "dark": "assets/wechat-qr-dark.jpg"
+        "light": "https://sponsor.xtt.p8.ink/assets/wechat-qr-light.jpg",
+        "dark": "https://sponsor.xtt.p8.ink/assets/wechat-qr-dark.jpg"
       },
       "description": {
         "zh": "打开微信扫一扫 · 支持预设或任意金额",
@@ -40,5 +40,42 @@
       }
     }
   ],
-  "leaderboard": []
+  "leaderboard": [
+    {
+      "rank": 1,
+      "id": "azhe",
+      "name": "予魔",
+      "isAnonymous": false,
+      "displayName": {
+        "zh": "予魔",
+        "en": "予魔"
+      },
+      "avatar": "",
+      "hasAvatar": false,
+      "totalAmount": 9.9,
+      "times": 1,
+      "latestAmount": 9.9,
+      "latestDate": "2026-12-07",
+      "latestNote": "星途漫漫悠悠，祝你初心经九不息",
+      "notes": [
+        "星途漫漫悠悠，祝你初心经九不息"
+      ],
+      "records": [
+        {
+          "amount": 9.9,
+          "date": "2026-12-07",
+          "note": "星途漫漫悠悠，祝你初心经九不息"
+        }
+      ],
+      "tier": {
+        "key": "t6",
+        "min": 6,
+        "label": {
+          "zh": "温茶",
+          "en": "Warm Tea"
+        }
+      },
+      "avatarUrl": ""
+    }
+  ]
 }

@@ -2,7 +2,7 @@
 
 站点部署后可通过下列静态 JSON 读取数据，无需密钥。赞助页不展示 API 入口，但这些地址仍然公开。
 
-以下路径都拼在站点根地址 `https://<username>.github.io/sponsor` 后（保留 `/sponsor`）。例如：`https://<username>.github.io/sponsor/api/qrcodes.json`。
+正式站点根地址是 `https://sponsor.xtt.p8.ink`，不需要加 `/sponsor`。例如：`https://sponsor.xtt.p8.ink/api/qrcodes.json`。
 
 | 用途 | 接口路径 | 说明 |
 | :--- | :--- | :--- |
@@ -16,7 +16,7 @@
 ### 调用示例（JavaScript / TypeScript）
 
 ```js
-const res = await fetch("https://<username>.github.io/sponsor/api/index.json");
+const res = await fetch("https://sponsor.xtt.p8.ink/api/index.json");
 const data = await res.json();
 
 // 1. 取出微信赞赏码图片完整直链

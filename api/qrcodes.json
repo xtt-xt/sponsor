@@ -1,7 +1,7 @@
 {
   "version": 1,
   "demo": false,
-  "updatedAt": "2026-12-05T19:17:19Z",
+  "updatedAt": "2026-12-07T10:53:46Z",
   "currency": "¥",
   "presets": [
     3,
@@ -19,10 +19,10 @@
         "en": "WeChat Tip Code"
       },
       "path": "assets/wechat-qr-light.jpg",
-      "url": "assets/wechat-qr-light.jpg",
+      "url": "https://sponsor.xtt.p8.ink/assets/wechat-qr-light.jpg",
       "variants": {
-        "light": "assets/wechat-qr-light.jpg",
-        "dark": "assets/wechat-qr-dark.jpg"
+        "light": "https://sponsor.xtt.p8.ink/assets/wechat-qr-light.jpg",
+        "dark": "https://sponsor.xtt.p8.ink/assets/wechat-qr-dark.jpg"
       },
       "description": {
         "zh": "打开微信扫一扫 · 支持预设或任意金额",
