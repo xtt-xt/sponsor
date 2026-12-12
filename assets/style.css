@@ -211,3 +211,10 @@ h1,h2 {font-family:var(--serif);line-height:1.25} h1 {font-size:clamp(24px,3vw,3
     }
   }
 }
+
+/* Seasonal layers stay outside the clipped card interiors. */
+.winter-layer {position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:3}
+.winter-layer.sky {z-index:-1}
+.winter-brand {display:flex;align-items:center;gap:3px}
+.winter-hat {background:none;border:0;padding:3px;width:36px;height:34px;transform:rotate(-12deg)}
+.winter-hat svg {display:block;width:100%}

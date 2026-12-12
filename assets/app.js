@@ -748,6 +748,7 @@
 
     renderAllText();
     warmAlternateQr();
+    if (state.config.christmas?.enabled) window.startWinter?.(currentAppearance);
 
     document.getElementById("lang-btn").addEventListener("click", () => {
       state.lang = state.lang === "zh" ? "en" : "zh";

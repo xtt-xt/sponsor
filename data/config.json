@@ -102,5 +102,6 @@
       }
     }
   ],
+  "christmas": { "enabled": true },
   "demo": false
 }

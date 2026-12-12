@@ -42,3 +42,9 @@
 推荐直接替换 `assets/wechat-qr-light.jpg` 和 `assets/wechat-qr-dark.jpg`。如果改了文件名或扩展名，也要同步修改 `data/config.json` 的 `qrcodes` 中对应的 `image`（浅色）和 `imageDark`（深色）。只有一张图片时，可以省略 `imageDark`。
 
 外部应用接入看 [API.md](API.md)。赞助页不展示 API 链接，但发布后的接口仍可直接访问。
+
+## 圣诞雪景
+
+在 `data/config.json` 中将 `christmas.enabled` 设为 `true` 开启，节后改成 `false` 关闭。开关不按日期自动变化。双击离线预览时要同步修改 `index.html` 里的 `christmas`。无需修改赞助记录。
+
+刷新后等约 10 秒，积雪只会出现在赞助者卡片上沿，点击对应卡片即可抖落。系统开启「减少动态效果」时不播放雪景；页面切到后台时暂停。
